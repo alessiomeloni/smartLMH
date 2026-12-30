@@ -1,0 +1,4 @@
+numpy
+art
+colorama
+termcolor
