@@ -22,7 +22,7 @@ The first commit is the code as I wrote it. The second commit is the small push 
 
 ## Vintage code, handle with care
 
-I wrote this in 2021, with a lot of enthusiasm, and I learned a lot along the way.
+I wrote this in 2021 with plenty of enthusiasm, and every bug taught me something.
 No AI, no autocomplete that thinks for you: only me, a search engine and too many `print()`.
 
 It is not perfect. There are strange names, brave decisions and comments that I would not write today.
