@@ -18,11 +18,11 @@ This is a calculator and not financial advice. Look at who wrote it.
 
 - The code: nothing. I only added `requirements.txt`.
 
-The first commit is the code as I wrote it, without keys and personal data. The second commit is the small push that it needed to start again.
+The first commit is the code as I wrote it. The second commit is the small push that it needed to start again.
 
 ## Vintage code, handle with care
 
-I wrote this in 2021, when I was a kid with a lot of enthusiasm and very little experience.
+I wrote this in 2021, with a lot of enthusiasm, some experience and still a lot to learn.
 No AI, no autocomplete that thinks for you: only me, a search engine and too many `print()`.
 
 It is not perfect. There are strange names, brave decisions and comments that I would not write today.
